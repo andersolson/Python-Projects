@@ -5,11 +5,22 @@ import wave
 # Configuration
 # ---------------------------------------------------
 
-AMBIENT_FILE = r"C:\Users\is_olson\Music\ambient_trimmed.wav"
-OUTPUT_FILE = r"C:\Users\is_olson\Music\focus_14hz.wav"
+AMBIENT_FILE = r"C:\Users\is_olson\Music\river-ambient\ambient_trimmed.wav"
+OUTPUT_FILE = r"C:\Users\is_olson\Music\river-ambient\Mountain_Stream_Relaxed_Focus_10hz.wav"
+# OUTPUT_FILE = r"C:\Users\is_olson\Music\river-ambient\Mountain_Stream_Deep_Work_14hz.wav"
+# OUTPUT_FILE = r"C:\Users\is_olson\Music\river-ambient\Mountain_Stream_Strong_Focus_15hz.wav"
 
+# Relaxed Focus - 10Hz
 LEFT_FREQ = 220
-RIGHT_FREQ = 234
+RIGHT_FREQ = 230
+
+# # Deep Work - 14Hz
+# LEFT_FREQ = 220
+# RIGHT_FREQ = 234
+#
+# # Strong Focus - 15Hz
+# LEFT_FREQ = 220
+# RIGHT_FREQ = 235
 
 AMBIENT_VOLUME = 0.95
 BINAURAL_VOLUME = 0.05
