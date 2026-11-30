@@ -48,6 +48,40 @@ Example:
 Fade in ≈ 4.0 sec
 Fade out ≈ 6.0 sec
 '''
+#
+# trim_start = 10.0  # example
+# trim_end   = 10.0    # example
+trim_start = 4.0  # example
+trim_end   = 6.0    # example
+
+trimmed = data[
+    int(trim_start * sample_rate):
+    len(data) - int(trim_end * sample_rate)
+]
+
+# Compare the loop point beginning and ending
+loop_check_sec = 3
+
+samples = loop_check_sec * sample_rate
+
+start = trimmed[:samples]
+end = trimmed[-samples:]
+
+print(
+    "Start RMS:",
+    np.sqrt(np.mean(start.astype(np.float64)**2))
+)
+
+print(
+    "End RMS:",
+    np.sqrt(np.mean(end.astype(np.float64)**2))
+)
+
+'''
+Example:
+Start RMS: 6036.7182166958255
+End RMS: 6143.390693436284
+'''
 
 seconds = 5
 samples = seconds * sample_rate
