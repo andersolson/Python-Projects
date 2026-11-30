@@ -38,6 +38,18 @@ To generate a binaural beat, simply keep the difference equal to the target brai
 **Beat frequency:** *6 Hz* or *5 Hz*  
 **Good for:** This is an upper-range Theta beat. Often used for enhanced memory recall, increased creative and intuitive states
 
+## 7. NEW Work Focus: All day listening with Pomodoro technique
+**Left ear:** 220 Hz  
+**Right ear:** 234 Hz  
+**Beat frequency:** 14 Hz  
+**Good for:** 14 Hz SMR = stronger attention, task persistence, fewer distractions.  
+
+This track is a combination of ambient river sounds and binaural beat with the following settings:  
+**Ambient Volume:** 95%  
+**Binaural Volume:** 5%  
+**Loop Continuously**  
+
+
 ## Other Auditory Studies
 
 ### Fungi
