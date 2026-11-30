@@ -6,9 +6,39 @@ import wave
 # ---------------------------------------------------
 
 AMBIENT_FILE = r"C:\Users\is_olson\Music\river-ambient\ambient_trimmed.wav"
+
+# Anxiety / Relaxation Tracks
+
+# OUTPUT_FILE = r"C:\Users\is_olson\Music\river-ambient\Mountain_Stream_Calm_Alertness_10hz.wav"
+# OUTPUT_FILE = r"C:\Users\is_olson\Music\river-ambient\Mountain_Stream_Relaxation_8hz.wav"
+# OUTPUT_FILE = r"C:\Users\is_olson\Music\river-ambient\Mountain_Stream_Anxiety_Reduction_6hz.wav"
+# OUTPUT_FILE = r"C:\Users\is_olson\Music\river-ambient\Mountain_Stream_Deep_Relaxation_5hz.wav"
+
+# Work / Focus Tracks
+
 # OUTPUT_FILE = r"C:\Users\is_olson\Music\river-ambient\Mountain_Stream_Relaxed_Focus_10hz.wav"
 # OUTPUT_FILE = r"C:\Users\is_olson\Music\river-ambient\Mountain_Stream_Deep_Work_14hz.wav"
-OUTPUT_FILE = r"C:\Users\is_olson\Music\river-ambient\Mountain_Stream_Strong_Focus_15hz.wav"
+# OUTPUT_FILE = r"C:\Users\is_olson\Music\river-ambient\Mountain_Stream_Strong_Focus_15hz.wav"
+
+# Anxiety / Relaxation Frequencies
+
+# # Calm Alertness - 10Hz Alpha
+# LEFT_FREQ = 100
+# RIGHT_FREQ = 110
+
+# # Relaxation - 8Hz Alpha
+# LEFT_FREQ = 100
+# RIGHT_FREQ = 108
+
+# # Anxiety Reduction - 6Hz Theta
+# LEFT_FREQ = 100
+# RIGHT_FREQ = 106
+
+# # Deep Relaxation - 5Hz Theta
+# LEFT_FREQ = 100
+# RIGHT_FREQ = 105
+
+# Work / Focus Frequencies
 
 # # Relaxed Focus - 10Hz
 # LEFT_FREQ = 220
