@@ -2,7 +2,7 @@ import wave
 import numpy as np
 
 # INPUT_FILE  = r"C:\Users\is_olson\Music\river-ambient\03 Restful, Flowing Mountain Stream.wav"
-wav_file = r"C:\Users\is_olson\Music\river-ambient\06 A Murmuring Sound of a Mountain Stream for Deep Relaxation.wav"
+INPUT_FILE  = r"C:\Users\is_olson\Music\river-ambient\06 A Murmuring Sound of a Mountain Stream for Deep Relaxation.wav"
 OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\ambient_trimmed.wav"
 
 # Parameters for trimming off fade in/out
