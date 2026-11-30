@@ -9,10 +9,10 @@ AMBIENT_FILE = r"C:\Users\is_olson\Music\focus-mix\ambient_trimmed.wav"
 
 # Anxiety / Relaxation Tracks
 
-OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Calm_Alertness_10hz.wav"
+# OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Calm_Alertness_10hz.wav"
 # OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Relaxation_8hz.wav"
 # OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Anxiety_Reduction_6hz.wav"
-# OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Deep_Relaxation_5hz.wav"
+OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Deep_Relaxation_5hz.wav"
 
 # Work / Focus Tracks
 
@@ -23,8 +23,8 @@ OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Calm_Alertness
 # Anxiety / Relaxation Frequencies
 
 # Calm Alertness - 10Hz Alpha
-BASE_FREQ = 100
-BEAT_FREQ = 10
+# BASE_FREQ = 100
+# BEAT_FREQ = 10
 
 # Relaxation - 8Hz Alpha
 # BASE_FREQ = 100
@@ -35,8 +35,8 @@ BEAT_FREQ = 10
 # BEAT_FREQ = 6
 
 # Deep Relaxation - 5Hz Theta
-# BASE_FREQ = 100
-# BEAT_FREQ = 5
+BASE_FREQ = 100
+BEAT_FREQ = 5
 
 # # Work / Focus Frequencies
 
@@ -60,7 +60,6 @@ RIGHT_FREQ = BASE_FREQ + BEAT_FREQ
 AMBIENT_VOLUME = 0.95
 BINAURAL_VOLUME = 0.05
 # BINAURAL_VOLUME = 0.02 # Suggested
-
 
 
 # ---------------------------------------------------
