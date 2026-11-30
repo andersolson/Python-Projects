@@ -5,57 +5,63 @@ import wave
 # Configuration
 # ---------------------------------------------------
 
-AMBIENT_FILE = r"C:\Users\is_olson\Music\river-ambient\ambient_trimmed.wav"
+AMBIENT_FILE = r"C:\Users\is_olson\Music\focus-mix\ambient_trimmed.wav"
 
 # Anxiety / Relaxation Tracks
 
-# OUTPUT_FILE = r"C:\Users\is_olson\Music\river-ambient\Mountain_Stream_Calm_Alertness_10hz.wav"
-# OUTPUT_FILE = r"C:\Users\is_olson\Music\river-ambient\Mountain_Stream_Relaxation_8hz.wav"
-# OUTPUT_FILE = r"C:\Users\is_olson\Music\river-ambient\Mountain_Stream_Anxiety_Reduction_6hz.wav"
-# OUTPUT_FILE = r"C:\Users\is_olson\Music\river-ambient\Mountain_Stream_Deep_Relaxation_5hz.wav"
+OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Calm_Alertness_10hz.wav"
+# OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Relaxation_8hz.wav"
+# OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Anxiety_Reduction_6hz.wav"
+# OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Deep_Relaxation_5hz.wav"
 
 # Work / Focus Tracks
 
-# OUTPUT_FILE = r"C:\Users\is_olson\Music\river-ambient\Mountain_Stream_Relaxed_Focus_10hz.wav"
-# OUTPUT_FILE = r"C:\Users\is_olson\Music\river-ambient\Mountain_Stream_Deep_Work_14hz.wav"
-# OUTPUT_FILE = r"C:\Users\is_olson\Music\river-ambient\Mountain_Stream_Strong_Focus_15hz.wav"
+# OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Relaxed_Focus_10hz.wav"
+# OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Deep_Work_14hz.wav"
+# OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Strong_Focus_15hz.wav"
 
 # Anxiety / Relaxation Frequencies
 
-# # Calm Alertness - 10Hz Alpha
-# LEFT_FREQ = 100
-# RIGHT_FREQ = 110
+# Calm Alertness - 10Hz Alpha
+BASE_FREQ = 100
+BEAT_FREQ = 10
 
-# # Relaxation - 8Hz Alpha
-# LEFT_FREQ = 100
-# RIGHT_FREQ = 108
+# Relaxation - 8Hz Alpha
+# BASE_FREQ = 100
+# BEAT_FREQ = 8
 
-# # Anxiety Reduction - 6Hz Theta
-# LEFT_FREQ = 100
-# RIGHT_FREQ = 106
+# Anxiety Reduction - 6Hz Theta
+# BASE_FREQ = 100
+# BEAT_FREQ = 6
 
-# # Deep Relaxation - 5Hz Theta
-# LEFT_FREQ = 100
-# RIGHT_FREQ = 105
+# Deep Relaxation - 5Hz Theta
+# BASE_FREQ = 100
+# BEAT_FREQ = 5
 
-# Work / Focus Frequencies
+# # Work / Focus Frequencies
 
-# # Relaxed Focus - 10Hz
-# LEFT_FREQ = 220
-# RIGHT_FREQ = 230
+# Relaxed Focus - 10Hz
+# BASE_FREQ = 120
+# BEAT_FREQ = 10
 
 # # Deep Work - 14Hz
-# LEFT_FREQ = 220
-# RIGHT_FREQ = 234
+# BASE_FREQ = 220
+# BEAT_FREQ = 14
 
 # Strong Focus - 15Hz
-LEFT_FREQ = 220
-RIGHT_FREQ = 235
+# BASE_FREQ = 220
+# BEAT_FREQ = 15
+
+# Define frequency for left ear and right ear based on input variables
+LEFT_FREQ = BASE_FREQ
+RIGHT_FREQ = BASE_FREQ + BEAT_FREQ
 
 # Volume settings for ambient-to-binaural mix
 AMBIENT_VOLUME = 0.95
 BINAURAL_VOLUME = 0.05
 # BINAURAL_VOLUME = 0.02 # Suggested
+
+
 
 # ---------------------------------------------------
 # Load Ambient File
