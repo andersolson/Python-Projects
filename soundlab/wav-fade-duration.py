@@ -1,5 +1,6 @@
 import wave
 import numpy as np
+import matplotlib.pyplot as plt
 
 wav_file = r"C:\Users\is_olson\Music\river-ambient\03 Restful, Flowing Mountain Stream.wav"
 
@@ -41,3 +42,21 @@ fade_out_sec = fade_out_idx * window_sec
 
 print(f"Fade in ≈ {fade_in_sec:.1f} sec")
 print(f"Fade out ≈ {fade_out_sec:.1f} sec")
+
+'''
+Example:
+Fade in ≈ 4.0 sec
+Fade out ≈ 6.0 sec
+'''
+
+seconds = 5
+samples = seconds * sample_rate
+
+plt.figure(figsize=(12,4))
+
+plt.plot(trimmed[:samples], label="Beginning")
+plt.plot(trimmed[-samples:], label="End")
+
+plt.legend()
+plt.title("Loop Point Comparison")
+plt.show()
