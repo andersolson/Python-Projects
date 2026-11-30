@@ -4,6 +4,48 @@
 import numpy as np
 import wave
 
+# FFT analysis
+def find_dominant_frequency(audio, sample_rate,
+                            min_freq=80,
+                            max_freq=400):
+
+    # Convert stereo to mono
+    mono = audio.mean(axis=1)
+
+    # Use first 60 seconds for faster analysis
+    samples_to_analyze = min(
+        len(mono),
+        sample_rate * 60
+    )
+
+    mono = mono[:samples_to_analyze]
+
+    # FFT
+    fft = np.fft.rfft(mono)
+
+    freqs = np.fft.rfftfreq(
+        len(mono),
+        d=1/sample_rate
+    )
+
+    magnitude = np.abs(fft)
+
+    # Restrict search range
+    mask = (
+        (freqs >= min_freq)
+        &
+        (freqs <= max_freq)
+    )
+
+    filtered_freqs = freqs[mask]
+    filtered_mag = magnitude[mask]
+
+    dominant_freq = filtered_freqs[
+        np.argmax(filtered_mag)
+    ]
+
+    return round(dominant_freq)
+
 # ---------------------------------------------------
 # Configuration
 # ---------------------------------------------------
