@@ -51,6 +51,7 @@ def find_dominant_frequency(audio, sample_rate,
 # ---------------------------------------------------
 
 AMBIENT_FILE = r"C:\Users\is_olson\Music\focus-mix\ambient_trimmed.wav"
+# AMBIENT_FILE = r"C:\Users\is_olson\Music\relax-mix\ambient_trimmed.wav"
 
 with wave.open(AMBIENT_FILE, "rb") as wf:
 
@@ -171,10 +172,10 @@ mixed = mixed.astype(np.int16)
 # ---------------------------------------------------
 
 # Anxiety / Relaxation Tracks
-OUTPUT_FILE = r"C:\Users\is_olson\Music\relax-mix\Mountain_Stream_Deep_Relaxation_5hz.wav"
+# OUTPUT_FILE = r"C:\Users\is_olson\Music\relax-mix\Mountain_Stream_Deep_Relaxation_5hz.wav"
 
 # Work / Focus Tracks
-# OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Strong_Focus_15hz.wav"
+OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Deep_Work_FFT_14hz.wav"
 
 with wave.open(OUTPUT_FILE, "wb") as wf:
 
