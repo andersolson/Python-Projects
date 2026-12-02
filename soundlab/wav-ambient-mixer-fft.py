@@ -7,15 +7,15 @@ import wave
 # FFT analysis
 def find_dominant_frequency(audio, sample_rate,
                             min_freq=80,
-                            max_freq=400):
+                            max_freq=750):
 
     # Convert stereo to mono
     mono = audio.mean(axis=1)
 
-    # Use first 60 seconds for faster analysis
+    # Use first 120 seconds for faster analysis
     samples_to_analyze = min(
         len(mono),
-        sample_rate * 60
+        sample_rate * 120
     )
 
     mono = mono[:samples_to_analyze]
@@ -47,69 +47,10 @@ def find_dominant_frequency(audio, sample_rate,
     return round(dominant_freq)
 
 # ---------------------------------------------------
-# Configuration
+# Load Ambient File
 # ---------------------------------------------------
 
 AMBIENT_FILE = r"C:\Users\is_olson\Music\focus-mix\ambient_trimmed.wav"
-
-# Anxiety / Relaxation Tracks
-
-# OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Calm_Alertness_10hz.wav"
-# OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Relaxation_8hz.wav"
-# OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Anxiety_Reduction_6hz.wav"
-OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Deep_Relaxation_5hz.wav"
-
-# Work / Focus Tracks
-
-# OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Relaxed_Focus_10hz.wav"
-# OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Deep_Work_14hz.wav"
-# OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Strong_Focus_15hz.wav"
-
-# Anxiety / Relaxation Frequencies
-
-# Calm Alertness - 10Hz Alpha
-# BASE_FREQ = 100
-# BEAT_FREQ = 10
-
-# Relaxation - 8Hz Alpha
-# BASE_FREQ = 100
-# BEAT_FREQ = 8
-
-# Anxiety Reduction - 6Hz Theta
-# BASE_FREQ = 100
-# BEAT_FREQ = 6
-
-# Deep Relaxation - 5Hz Theta
-BASE_FREQ = 100
-BEAT_FREQ = 5
-
-# # Work / Focus Frequencies
-
-# Relaxed Focus - 10Hz
-# BASE_FREQ = 120
-# BEAT_FREQ = 10
-
-# # Deep Work - 14Hz
-# BASE_FREQ = 220
-# BEAT_FREQ = 14
-
-# Strong Focus - 15Hz
-# BASE_FREQ = 220
-# BEAT_FREQ = 15
-
-# Define frequency for left ear and right ear based on input variables
-LEFT_FREQ = BASE_FREQ
-RIGHT_FREQ = BASE_FREQ + BEAT_FREQ
-
-# Volume settings for ambient-to-binaural mix
-AMBIENT_VOLUME = 0.95
-BINAURAL_VOLUME = 0.05
-# BINAURAL_VOLUME = 0.02 # Suggested
-
-
-# ---------------------------------------------------
-# Load Ambient File
-# ---------------------------------------------------
 
 with wave.open(AMBIENT_FILE, "rb") as wf:
 
@@ -128,9 +69,55 @@ if channels != 2:
 
 ambient = audio.reshape(-1, 2).astype(np.float64)
 
+BASE_FREQ = find_dominant_frequency(
+    ambient,
+    sample_rate
+)
+
+print(
+    f"Detected dominant ambient frequency: "
+    f"{BASE_FREQ} Hz"
+)
+
 duration = frame_count / sample_rate
 
 print(f"Duration: {duration:.2f} seconds")
+
+# ---------------------------
+# Beat Frequency Presets
+# ---------------------------
+
+# BEAT_FREQ = 5   # Deep Relaxation
+# BEAT_FREQ = 6   # Anxiety Reduction
+# BEAT_FREQ = 8   # Relaxation
+# BEAT_FREQ = 10  # Relaxed Focus
+BEAT_FREQ = 14    # Deep Work
+# BEAT_FREQ = 15  # Strong Focus
+
+# ---------------------------------------------------
+# Configuration
+# ---------------------------------------------------
+
+# Define frequency for left ear and right ear based on input variables
+LEFT_FREQ = BASE_FREQ
+RIGHT_FREQ = BASE_FREQ + BEAT_FREQ
+
+# Volume settings for ambient-to-binaural mix
+AMBIENT_VOLUME = 0.95
+BINAURAL_VOLUME = 0.05
+# BINAURAL_VOLUME = 0.02 # Suggested
+
+print(
+    f"Left Carrier : {LEFT_FREQ} Hz"
+)
+
+print(
+    f"Right Carrier: {RIGHT_FREQ} Hz"
+)
+
+print(
+    f"Beat Frequency: {BEAT_FREQ} Hz"
+)
 
 # ---------------------------------------------------
 # Generate Binaural Tone
@@ -182,6 +169,12 @@ mixed = mixed.astype(np.int16)
 # ---------------------------------------------------
 # Save
 # ---------------------------------------------------
+
+# Anxiety / Relaxation Tracks
+OUTPUT_FILE = r"C:\Users\is_olson\Music\relax-mix\Mountain_Stream_Deep_Relaxation_5hz.wav"
+
+# Work / Focus Tracks
+# OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Strong_Focus_15hz.wav"
 
 with wave.open(OUTPUT_FILE, "wb") as wf:
 
