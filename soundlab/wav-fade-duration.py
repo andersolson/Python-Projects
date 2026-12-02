@@ -2,8 +2,8 @@ import wave
 import numpy as np
 import matplotlib.pyplot as plt
 
-# wav_file = r"C:\Users\is_olson\Music\river-ambient\03 Restful, Flowing Mountain Stream.wav"
-wav_file = r"C:\Users\is_olson\Music\river-ambient\06 A Murmuring Sound of a Mountain Stream for Deep Relaxation.wav"
+wav_file = r"C:\Users\is_olson\Music\river-ambient\03 Restful, Flowing Mountain Stream.wav"
+# wav_file = r"C:\Users\is_olson\Music\river-ambient\06 A Murmuring Sound of a Mountain Stream for Deep Relaxation.wav"
 
 with wave.open(wav_file, "rb") as wf:
     sample_rate = wf.getframerate()

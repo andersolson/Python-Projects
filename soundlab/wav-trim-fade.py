@@ -1,13 +1,14 @@
 import wave
 import numpy as np
 
-# INPUT_FILE  = r"C:\Users\is_olson\Music\river-ambient\03 Restful, Flowing Mountain Stream.wav"
-INPUT_FILE  = r"C:\Users\is_olson\Music\river-ambient\06 A Murmuring Sound of a Mountain Stream for Deep Relaxation.wav"
+INPUT_FILE  = r"C:\Users\is_olson\Music\river-ambient\03 Restful, Flowing Mountain Stream.wav"
+# INPUT_FILE  = r"C:\Users\is_olson\Music\river-ambient\06 A Murmuring Sound of a Mountain Stream for Deep Relaxation.wav"
 OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\ambient_trimmed.wav"
+# OUTPUT_FILE = r"C:\Users\is_olson\Music\relax-mix\ambient_trimmed.wav"
 
 # Parameters for trimming off fade in/out
-TRIM_START_SEC = 5
-TRIM_END_SEC   = 7.2
+TRIM_START_SEC = 4.0
+TRIM_END_SEC   = 6.0
 
 with wave.open(INPUT_FILE, "rb") as wf:
     channels = wf.getnchannels()
