@@ -89,10 +89,10 @@ print(f"Duration: {duration:.2f} seconds")
 # ---------------------------
 
 # BEAT_FREQ = 5   # Deep Relaxation
-# BEAT_FREQ = 6   # Anxiety Reduction
+BEAT_FREQ = 6   # Anxiety Reduction
 # BEAT_FREQ = 8   # Relaxation
 # BEAT_FREQ = 10  # Relaxed Focus
-BEAT_FREQ = 14    # Deep Work
+# BEAT_FREQ = 14    # Deep Work
 # BEAT_FREQ = 15  # Strong Focus
 
 # ---------------------------------------------------
@@ -172,10 +172,10 @@ mixed = mixed.astype(np.int16)
 # ---------------------------------------------------
 
 # Anxiety / Relaxation Tracks
-# OUTPUT_FILE = r"C:\Users\is_olson\Music\relax-mix\Mountain_Stream_Deep_Relaxation_5hz.wav"
+OUTPUT_FILE = r"C:\Users\is_olson\Music\relax-mix\Mountain_Stream_Anxiety_Reduction_FFT_6hz.wav"
 
 # Work / Focus Tracks
-OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Deep_Work_FFT_14hz.wav"
+# OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Deep_Work_FFT_14hz.wav"
 
 with wave.open(OUTPUT_FILE, "wb") as wf:
 
