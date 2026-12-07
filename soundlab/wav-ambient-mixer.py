@@ -5,20 +5,27 @@ import wave
 # Configuration
 # ---------------------------------------------------
 
-AMBIENT_FILE = r"C:\Users\is_olson\Music\focus-mix\ambient_trimmed.wav"
+# AMBIENT_FILE = r"C:\Users\is_olson\Music\focus-mix\ambient_trimmed.wav"
+# AMBIENT_FILE = r"C:\Users\is_olson\Music\relax-mix\ambient_trimmed.wav"
+AMBIENT_FILE = r"C:\Users\is_olson\Music\growth-mix\ambient_trimmed.wav"
 
 # Anxiety / Relaxation Tracks
 
 # OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Calm_Alertness_10hz.wav"
 # OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Relaxation_8hz.wav"
 # OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Anxiety_Reduction_6hz.wav"
-OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Deep_Relaxation_5hz.wav"
+# OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Deep_Relaxation_5hz.wav"
 
 # Work / Focus Tracks
 
 # OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Relaxed_Focus_10hz.wav"
 # OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Deep_Work_14hz.wav"
 # OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Strong_Focus_15hz.wav"
+
+# Key of Tree Growth / Stimulation Tracks
+
+# OUTPUT_FILE = r"C:\Users\is_olson\Music\growth-mix\Babbling_Brook_Growth_Stimulation_750_15hz.wav"
+OUTPUT_FILE = r"C:\Users\is_olson\Music\growth-mix\Babbling_Brook_Growth_Stimulation_225_15hz.wav"
 
 # Anxiety / Relaxation Frequencies
 
@@ -34,9 +41,9 @@ OUTPUT_FILE = r"C:\Users\is_olson\Music\focus-mix\Mountain_Stream_Deep_Relaxatio
 # BASE_FREQ = 100
 # BEAT_FREQ = 6
 
-# Deep Relaxation - 5Hz Theta
-BASE_FREQ = 100
-BEAT_FREQ = 5
+# # Deep Relaxation - 5Hz Theta
+# BASE_FREQ = 100
+# BEAT_FREQ = 5
 
 # # Work / Focus Frequencies
 
@@ -51,6 +58,16 @@ BEAT_FREQ = 5
 # Strong Focus - 15Hz
 # BASE_FREQ = 220
 # BEAT_FREQ = 15
+
+# # Growth Stimulation Frequencies
+
+# # Strong Response Frequency 1
+# BASE_FREQ = 750
+# BEAT_FREQ = 15
+
+# Strong Response Frequency 2
+BASE_FREQ = 225
+BEAT_FREQ = 15
 
 # Define frequency for left ear and right ear based on input variables
 LEFT_FREQ = BASE_FREQ
