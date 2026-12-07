@@ -25,7 +25,8 @@ AMBIENT_FILE = r"C:\Users\is_olson\Music\growth-mix\ambient_trimmed.wav"
 # Key of Tree Growth / Stimulation Tracks
 
 # OUTPUT_FILE = r"C:\Users\is_olson\Music\growth-mix\Babbling_Brook_Growth_Stimulation_750_15hz.wav"
-OUTPUT_FILE = r"C:\Users\is_olson\Music\growth-mix\Babbling_Brook_Growth_Stimulation_225_15hz.wav"
+# OUTPUT_FILE = r"C:\Users\is_olson\Music\growth-mix\Babbling_Brook_Growth_Stimulation_225_15hz.wav"
+OUTPUT_FILE = r"C:\Users\is_olson\Music\growth-mix\Babbling_Brook_Growth_Stimulation_225_15hz_mod.wav"
 
 # Anxiety / Relaxation Frequencies
 
@@ -122,6 +123,7 @@ mod_depth = 0.25
 
 modulator = (1 - mod_depth + mod_depth * ((np.sin(2 * np.pi * BEAT_FREQ * t) + 1) / 2))
 
+left_tone = (np.sin(2 * np.pi * LEFT_FREQ * t) * modulator)
 right_tone = (np.sin(2 * np.pi * RIGHT_FREQ * t) * modulator)
 
 binaural = np.column_stack((left_tone,right_tone))
