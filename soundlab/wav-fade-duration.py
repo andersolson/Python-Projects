@@ -2,7 +2,8 @@ import wave
 import numpy as np
 import matplotlib.pyplot as plt
 
-wav_file = r"C:\Users\is_olson\Music\river-ambient\03 Restful, Flowing Mountain Stream.wav"
+wav_file  = r"C:\Users\is_olson\Music\river-ambient\02 Calming Babbling Brook for Stress Relief.wav"
+# wav_file = r"C:\Users\is_olson\Music\river-ambient\03 Restful, Flowing Mountain Stream.wav"
 # wav_file = r"C:\Users\is_olson\Music\river-ambient\06 A Murmuring Sound of a Mountain Stream for Deep Relaxation.wav"
 
 with wave.open(wav_file, "rb") as wf:
