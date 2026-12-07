@@ -115,20 +115,16 @@ t = np.linspace(
     endpoint=False
 )
 
-left_tone = np.sin(
-    2 * np.pi * LEFT_FREQ * t
-)
+# left_tone = np.sin(2 * np.pi * LEFT_FREQ * t)
+# right_tone = np.sin(2 * np.pi * RIGHT_FREQ * t)
 
-right_tone = np.sin(
-    2 * np.pi * RIGHT_FREQ * t
-)
+mod_depth = 0.25
 
-binaural = np.column_stack(
-    (
-        left_tone,
-        right_tone
-    )
-)
+modulator = (1 - mod_depth + mod_depth * ((np.sin(2 * np.pi * BEAT_FREQ * t) + 1) / 2))
+
+right_tone = (np.sin(2 * np.pi * RIGHT_FREQ * t) * modulator)
+
+binaural = np.column_stack((left_tone,right_tone))
 
 binaural *= 32767
 
